@@ -1,0 +1,35 @@
+Tema 3 PCLP 
+
+
+
+-----------Functia LOAD ------------
+Incarca intr o matrice de tip structura RGBW , unde RGB reprezinta pixelii daca este color si W reprezinta 
+valoarea intensitatii de alb in cazul grayscale
+aceasta incarca si din fisier text si din fisier binar
+
+
+-----------Functia SAVE ------------
+
+Functia save salveaza in fisier text/binar in functie de parametrul primit "Magic word" din enunt
+acesta in codd se numeste file_type
+
+
+-----------Functia SELECT ------------
+Selecteaza in functie de coordonatele primite / textul ALL regiunea de lucru
+daca coordonatele nu sunt valide sau sunt mai multe decat 4 sau nu sunt cifre se trece la comanda urm
+
+-----------Functia ROTATE ------------
+verifica daca este un unghi cunoscut de 0 sau 360 sau -360
+
+
+-----------Functia CROP ------------
+salveaza fisierul dar doar cu selectia de dinainte de la select
+
+
+Functia HISTOGRAM 
+incearca calcularea unei HISTOGRAM in functie de vectori de frecventa
+
+FUNCTIA EDGE SHARPEN BLUR GAUSSIAN BLUR , aplica peste new R sau new G sau new B valoarea in functie de kernel si evita edges
+
+
+
